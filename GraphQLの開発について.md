@@ -48,5 +48,6 @@ https://github.com/yuki-snow1823/diary/pull/73/ こちらが参考になりま�
 
 
 ## 参考になるドキュメント
-[GraphQL \- Welcome](https://graphql-ruby.org/). 
+[GraphQL \- Welcome](https://graphql-ruby.org/)
+
 [Ruby on Rails & GraphQLの環境構築と実装](https://rightcode.co.jp/blog/information-technology/ruby-on-rails-graphql-environment-implementation-syain)
