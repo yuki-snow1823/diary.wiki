@@ -30,8 +30,23 @@ GraphQLの場合、大きな特徴として**エンドポイントの設計の�
 
 しかし、GraphQLを用いるとバックエンド側のAPIのエンドポイントは`/graphql`に統一されます。便利ですね。皆さんが開発に参加していただく場合、エンドポイントの設計や実装が不要になります。
 
-また、もう1つの特徴として1度GraphQL（のQueryやMutation）を定義してしまえば、フロント側で取得したいデータを定義して自由に取得できるという点が挙げられます。
+また、もう1つの特徴として1度GraphQL（のQueryやMutation）を定義してしまえば、**フロント側で取得したいデータを定義して自由に取得でき**るという点が挙げられます。
 
 例えば、本のデータを丸ごと返すGraphQLを作成しておけば、ある画面ではタイトルだけ、ある画面では筆者だけ、取得するといったことが可能です。
 
 ## 具体の実装手順
+データの取得をしたい場合、それ以外の場合で分かれます。GETとPATCH、DELETE、POSTで分かれる感じですね。
+
+### GET、データを取得する系の実装を行う場合
+https://github.com/yuki-snow1823/diary/pull/17 こちらが参考になります。（時間のある時に解説加筆します）
+
+### それ以外のデータを操作する系の実装を行う場合
+https://github.com/yuki-snow1823/diary/pull/54/ こちらが参考になります。（時間のある時に解説加筆します）
+
+### テスト設計
+https://github.com/yuki-snow1823/diary/pull/73/ こちらが参考になります。（時間のある時に解説加筆します）
+
+
+## 参考になるドキュメント
+[GraphQL \- Welcome](https://graphql-ruby.org/). 
+[Ruby on Rails & GraphQLの環境構築と実装](https://rightcode.co.jp/blog/information-technology/ruby-on-rails-graphql-environment-implementation-syain)
